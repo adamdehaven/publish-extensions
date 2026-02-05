@@ -543,6 +543,9 @@
   "kisstkondoros.vscode-gutter-preview": {
     "repository": "https://github.com/kisstkondoros/gutter-preview"
   },
+  "konghq.vscode-konnect-dev-portal-toolkit": {
+    "repository": "https://github.com/Kong/vscode-konnect-portal"
+  },
   "korekontrol.saltstack": {
     "repository": "https://github.com/korekontrol/vscode-saltstack"
   },
